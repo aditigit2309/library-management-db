@@ -1,6 +1,12 @@
-# Library Management Database
+# library-management-db
 
 A PostgreSQL-based library management system with a Python script for running queries.
+## Database Relationships
+
+The following diagram represents the relationships between the tables
+in the Library Management Database.
+
+![Database Relationship Diagram](image/relationship_table.png)
 
 ## Tables
 
