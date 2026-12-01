@@ -10,6 +10,22 @@ A PostgreSQL-based library management system with a Python script for running qu
 - `book_authors`: links books to authors (many-to-many)
 - `borrowings`: tracks which member borrowed which book
 
+## Query Performance Optimization
+
+An index was created on the `borrowings` table to improve query performance.
+
+### Before Indexing
+
+Query execution before creating the index.
+
+![Before Index](image/before1.png)
+
+### After Indexing
+
+Query execution after creating the index.
+
+![After Index](image/after2.png)
+
 ## Setup
 
 1. Install PostgreSQL and Python 3.
